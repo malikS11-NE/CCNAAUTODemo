@@ -1,2 +1,3 @@
 name = input("Enter your name: ")
-print(f"Hello, {name}!")
+city = input("Enter your city: ")
+print(f"Hello, {name} from {city}!")
